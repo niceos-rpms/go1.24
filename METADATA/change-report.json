@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "go1.24",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.24.11-1",
+        "old": "1.24.11-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "go1.24",
+        "old": "go1.24"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.24.11",
+        "old": "1.24.11"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "go1.24.11.src.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "03f70f68ee456b034ee6d7374eb2b23d8383f0ae50b4f3106bb8c7992708c31b",
+      "exists_in_core": true,
+      "new_sha256": "03f70f68ee456b034ee6d7374eb2b23d8383f0ae50b4f3106bb8c7992708c31b",
+      "old_lock_sha256": "03f70f68ee456b034ee6d7374eb2b23d8383f0ae50b4f3106bb8c7992708c31b"
+    },
+    "spec_file": "go1.24.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "go1.24",
+  "run_id": "20260427T175349Z"
+}

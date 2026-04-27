@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "go1.24.11.src.tar.gz",
+      "gost12": "3de4a7f9406be93c0eecf7816fce61e6d13bd1c8b0e6076468af6b196ca168e8",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "go1.24.11.src.tar.gz",
+      "remote_url": "https://golang.org/dl/go1.24.11.src.tar.gz",
+      "sha256": "ffdf97766a4c4b135cd53809713978e9ee1a943b2c8e28ad221a5429de30e210",
+      "size": 30801851,
+      "token": "https://golang.org/dl/go1.24.11.src.tar.gz",
+      "wanted": "go1.24.11.src.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "go1.24",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.24.11-1",
+    "name": "go1.24",
+    "release": "1",
+    "version": "1.24.11"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "go1.24.spec",
+    "gost12": "3f44b33289caef675c1984b72f886aca9dceb134c25ca80b89dc86d094f9571f",
+    "preprocessed_sha256": "1d807725baab279c6df634be8fd15a8239d53f8beb5f424a314232afab3025a9",
+    "sha256": "03f70f68ee456b034ee6d7374eb2b23d8383f0ae50b4f3106bb8c7992708c31b"
+  }
+}

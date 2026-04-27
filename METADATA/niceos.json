@@ -1,0 +1,100 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:go1.24:go1.24:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Provides": [
+      "go = 1.24.11",
+      "golang = 1.24.11",
+      "golang(1.24.11) = 1.24.11"
+    ],
+    "Requires": [
+      "gcc",
+      "glibc"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/go1.24@1.24.11-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "d895eb9126865527c87cd5f2a1bcb6ccbc29e9179c73676d6aa520596a38d85f",
+  "metadata_format": 2,
+  "package_dir": "go1.24",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/go1.24.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "go1.24.11.src.tar.gz",
+        "gost12": "3de4a7f9406be93c0eecf7816fce61e6d13bd1c8b0e6076468af6b196ca168e8",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "go1.24.11.src.tar.gz",
+        "remote_url": "https://golang.org/dl/go1.24.11.src.tar.gz",
+        "sha256": "ffdf97766a4c4b135cd53809713978e9ee1a943b2c8e28ad221a5429de30e210",
+        "size": 30801851,
+        "token": "https://golang.org/dl/go1.24.11.src.tar.gz",
+        "wanted": "go1.24.11.src.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.24.11-1",
+    "gost12": "3f44b33289caef675c1984b72f886aca9dceb134c25ca80b89dc86d094f9571f",
+    "license": "BSD-3-Clause",
+    "name_tag": "go1.24",
+    "preprocessed_sha256": "1d807725baab279c6df634be8fd15a8239d53f8beb5f424a314232afab3025a9",
+    "release": "1",
+    "sha256": "03f70f68ee456b034ee6d7374eb2b23d8383f0ae50b4f3106bb8c7992708c31b",
+    "summary": "Compiler and tools for the Go programming language",
+    "url": "https://golang.org",
+    "version": "1.24.11"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "golang.org"
+    ]
+  }
+}
